@@ -24,6 +24,7 @@ header,
 main,
 footer {
     width: 840px;
+    max-width: 100%;
     margin: 0 auto;
     background-color: #fff;
     padding: 20px;
@@ -193,18 +194,19 @@ section {
     margin-top: 6px;
 }
 
-/* Contact Page: Company Info & Map + Form Row */
-.company-info {
+/* Contact Page: Company Header */
+.company-header {
     text-align: center;
-    margin: 16px 0;
+    margin: 0 0 16px 0;
     padding: 12px;
 }
 
-.company-info p {
+.company-header p {
     margin: 4px 0;
     padding: 0;
 }
 
+/* Contact Page: Map + Form Grid */
 .contact-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -213,13 +215,78 @@ section {
     margin: 16px 0;
 }
 
-.contact-grid iframe,
-.contact-grid .map-box {
+.map-box iframe {
     width: 100%;
-    min-height: 280px;
+    height: 300px;
     border: 0;
     border-radius: 4px;
     display: block;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-row label,
+.row-label,
+.form-stack label {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-stack textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #90a4ae;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.radio-options {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.radio-options label,
+.checkbox-row label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.form-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.submit-btn {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: var(--secondary-color);
 }
 
 /* Contact Page: Employee Profiles (3 columns across) */
@@ -292,4 +359,40 @@ footer p {
     width: 30px;
     height: 30px;
     display: block;
+}
+
+/* Mobile Responsive Layout */
+@media (max-width: 760px) {
+
+    header,
+    main,
+    footer {
+        width: 100%;
+        padding: 14px;
+    }
+
+    header {
+        grid-template-columns: auto 1fr;
+        gap: 12px;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        gap: 10px 14px;
+    }
+
+    .contact-grid,
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-grid img {
+        height: 220px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
 }
