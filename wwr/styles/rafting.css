@@ -361,8 +361,226 @@ footer p {
     display: block;
 }
 
+/* Hero CTA button positioned over the hero image */
+.cta-link {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cta-link:hover {
+    background-color: var(--secondary-color);
+}
+
+/* 2-Column CSS Grid for Home Offerings */
+.offerings-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 20px 0;
+    padding: 16px;
+}
+
+.offering-card {
+    margin: 0;
+    padding: 0;
+}
+
+.offering-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Newsletter Form Layout */
+.newsletter-box {
+    text-align: center;
+    margin: 20px 0;
+    padding: 20px;
+}
+
+.newsletter-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+    margin-top: 14px;
+    text-align: left;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.field-group input {
+    padding: 8px 10px;
+    border: 1px solid #90a4ae;
+    border-radius: 4px;
+}
+
+/* Trips Page: Heading and Call to Action */
+.trips-cta {
+    text-align: center;
+    padding: 30px 15px;
+    background-color: #eaf6fb;
+}
+
+.trips-cta h1 {
+    margin-bottom: 12px;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.trips-cta p {
+    max-width: 600px;
+    margin: 0 auto 18px;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cta-btn:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Trips Page: Three-Column Grid */
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 20px 0;
+    padding: 16px;
+    align-items: stretch;
+}
+
+.trip-card {
+    background-color: #fff;
+    border: 1px solid #d9e2ec;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.trip-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.trip-card h2 {
+    font-size: 1.1rem;
+    margin: 12px 0 8px;
+    text-align: left;
+}
+
+.trip-card p {
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* Trips Page: Comparison Table */
+.trips-table-section {
+    margin: 20px 0;
+    padding: 16px;
+}
+
+.trips-table-section h2 {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.trips-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+.trips-table th,
+.trips-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #d9e2ec;
+}
+
+.trips-table th {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.trips-table tbody tr:nth-child(even) {
+    background-color: #f0f7fa;
+}
+
+/* Consistent Home Page Cards */
+.offering-card {
+    background-color: #fff;
+    border: 1px solid #d9e2ec;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.offering-card h2 {
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+.offering-card p {
+    text-align: left;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
 /* Mobile Responsive Layout */
 @media (max-width: 760px) {
+    .trips-cta h1 {
+        font-size: 1.6rem;
+    }
+
+    .trip-card img {
+        height: 200px;
+    }
+
+    .trips-table-section {
+        overflow-x: auto;
+    }
+
+    .trips-table {
+        min-width: 600px;
+    }
+
+    .trips-grid,
+    .offerings-grid,
+    .newsletter-form {
+        grid-template-columns: 1fr;
+    }
 
     header,
     main,

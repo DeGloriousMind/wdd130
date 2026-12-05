@@ -20,3 +20,4 @@ AI coding agents should treat it as a beginner-oriented student exercise collect
 - Respect the existing tutor role in `.github/copilot-instructions.md` and `CLAUDE.md`.
 - If asked to help, explain semantic HTML, CSS selectors, box model, layout, or responsive design clearly.
 - Avoid generating full pages or full CSS files; guidance should be incremental and educational.
+/* Stack cleanly on mobile screens */
